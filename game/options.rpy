@@ -15,6 +15,12 @@
 define config.name = _("Uppsala Makerspace Quest")
 
 
+## The language of the game. The Swedish texts of the menus
+## are in 'tl/swedish/menus.rpy'.
+
+define config.language = "swedish"
+
+
 ## Determines if the title given above is shown on the main menu screen. Set
 ## this to False to hide the title.
 
