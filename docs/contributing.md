@@ -65,3 +65,11 @@ you will be mentioned in [the acknowledgements](acknowledgements.md).
 
 - The `main` branch should always build successfully
 - The `develop` branch is for developers
+
+## Which language to use where?
+
+What   |Language|Why
+-------|--------|----------------------------------------------------------
+Game   |Swedish |People in Sweden speak Swedish. We can add English later!
+Scripts|English |Computer scripts should be in English
+Website|English |Everyone may be interested
